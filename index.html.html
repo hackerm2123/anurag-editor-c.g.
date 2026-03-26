@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anurag Editor C.G. - Pro Video Editor | Motion Graphics</title>
+    <meta name="description" content="Anurag Editor C.G. - Professional Video Editing, Motion Graphics, 3D Reels, Photo Editing">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Google Adsense Header Ad Space -->
+    <div class="header-ad">
+        <!-- Header Ad Code Yahan Daal Dena -->
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2><i class="fas fa-video"></i> Anurag Editor C.G.</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#feed">Feed</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Anurag Editor C.G.</h1>
+            <h3>Pro Video Editor & Motion Graphics Expert</h3>
+            <p>3D Reels | Photo Editing | Instagram Reels | YouTube Videos</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn-primary">View My Work</a>
+                <a href="#contact" class="btn-secondary">Hire Me Now</a>
+            </div>
+        </div>
+        <div class="hero-video">
+            <video autoplay muted loop playsinline>
+                <source src="hero-bg.mp4" type="video/mp4">
+                Your browser doesn't support video.
+            </video>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">My Services <span class="gradient-text">by Anurag Editor C.G.</span></h2>
+            <div class="services-grid">
+                <div class="service-card" onclick="redirectToPortfolio('motion-graphics')">
+                    <i class="fas fa-magic"></i>
+                    <h3>Motion Graphics</h3>
+                    <p>Professional motion graphics for brands</p>
+                </div>
+                <div class="service-card" onclick="redirectToPortfolio('video-editing')">
+                    <i class="fas fa-video-slash"></i>
+                    <h3>Video Editing</h3>
+                    <p>High-quality video editing services</p>
+                </div>
+                <div class="service-card" onclick="redirectToPortfolio('photo-editing')">
+                    <i class="fas fa-image"></i>
+                    <h3>Photo Editing</h3>
+                    <p>Professional photo retouching</p>
+                </div>
+                <div class="service-card" onclick="redirectToPortfolio('3d-reels')">
+                    <i class="fas fa-cube"></i>
+                    <h3>3D Reel Editing</h3>
+                    <p>Amazing 3D Instagram reels</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio - Anurag Editor C.G.</h2>
+            <div id="portfolio-content">
+                <div class="portfolio-placeholder">
+                    <i class="fas fa-play-circle" style="font-size: 5rem; color: #ff6b6b;"></i>
+                    <h3>Select a category above</h3>
+                    <p>Click any service to see Anurag Editor C.G.'s amazing work!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Style Feed -->
+    <section id="feed" class="feed-section">
+        <div class="container">
+            <h2 class="section-title">Latest Posts by Anurag Editor C.G.</h2>
+            
+            <!-- Admin Panel - Sirf tere liye -->
+            <div class="admin-panel" id="adminPanel">
+                <h3><i class="fas fa-plus-circle"></i> Anurag Editor C.G. - Add New Post</h3>
+                <input type="file" id="postMedia" accept="image/*,video/*" multiple>
+                <textarea id="postCaption" placeholder="Write caption... #AnuragEditorCG #MotionGraphics"></textarea>
+                <select id="postCategory">
+                    <option value="motion-graphics">Motion Graphics</option>
+                    <option value="video-editing">Video Editing</option>
+                    <option value="photo-editing">Photo Editing</option>
+                    <option value="3d-reels">3D Reels</option>
+                </select>
+                <button onclick="addPost()">🚀 Post Now</button>
+            </div>
+
+            <!-- Posts Feed -->
+            <div class="posts-feed" id="postsFeed">
+                <!-- Demo Posts -->
+                <div class="demo-post post">
+                    <img src="https://via.placeholder.com/400x250/ff6b6b/ffffff?text=Motion+Graphics" class="post-media" alt="Motion Graphics">
+                    <div class="post-content">
+                        <div class="post-caption">
+                            🔥 New Motion Graphics project completed! #AnuragEditorCG #MotionGraphics
+                        </div>
+                        <div class="post-actions">
+                            <div class="action-buttons">
+                                <i class="far fa-heart" onclick="toggleLike(this)"> 127</i>
+                                <i class="far fa-comment" onclick="toggleComments(this)"> 23</i>
+                                <i class="far fa-share-square"> 15</i>
+                            </div>
+                            <span class="post-time">2 hours ago</span>
+                        </div>
+                        <div class="comments-section" style="display:none;">
+                            <div class="comment">Great work Anurag bhai! 🔥</div>
+                            <div class="comment-input">
+                                <input type="text" placeholder="Add comment...">
+                                <button>Post</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Anurag Editor C.G.</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>anurag.editorcg@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>+91 9876543210</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>24/7 Available</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 <strong>Anurag Editor C.G.</strong> - Professional Video Editing Services. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
